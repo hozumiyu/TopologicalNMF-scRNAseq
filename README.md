@@ -1,5 +1,6 @@
 # Topological Nonnegative Matrix Factorization
-## This repository can be used to produce the results for the paper entitled 'Analyzing Single Cell RNA Sequencing with Topological Nonnegative Matrix Factorization', published in the Journal of Computational and Applied Mathematics. [[link](https://www.sciencedirect.com/science/article/pii/S0377042724000918?via%3Dihub)]([doc:linking-to-pages#anchor-links](https://doi.org/10.1016/j.cam.2024.115842))
+## This repository can be used to produce the results for the paper entitled 'Analyzing Single Cell RNA Sequencing with Topological Nonnegative Matrix Factorization', published in the Journal of Computational and Applied Mathematics. 
+[https://doi.org/10.1016/j.cam.2024.115842](https://doi.org/10.1016/j.cam.2024.115842)
 
 
 ## Requirement

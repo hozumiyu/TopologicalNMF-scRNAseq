@@ -10,14 +10,8 @@
 pip install numpy scikit-learn wget scipy
 ```
 
+
 ## Running the Code
-* main_nmf_benchmark.py
-  * Computes the NMF, rNMF, GNMF and rGNMF for the given data.
-  * python main_nmf_benchmark.py --data [DATA NAME]
-  * The default is set to GSE75748time, but you can change it using the below example.
-```
-python main_nmf_benchmark.py --data GSE75748time
-```
 * main_tnmf.py
   * Computes the topological nonnegative matrix factorization
   * --data [DATA NAME]
@@ -47,6 +41,14 @@ python main_tnmf.py --data GSE75748time --method kTNMF --weights 1,0,1,0,1,0,1,1
 python main_tnmf.py --data GSE75748time --method TNMF --weights 1,0,1,0,1,0,1,1 --n_neighbors 8 --l 0
 ```
 
+
+* main_nmf_benchmark.py
+  * Computes the NMF, rNMF, GNMF and rGNMF for the given data.
+  * python main_nmf_benchmark.py --data [DATA NAME]
+  * The default is set to GSE75748time, but you can change it using the below example.
+```
+python main_nmf_benchmark.py --data GSE75748time
+```
 
 
 ## Content:

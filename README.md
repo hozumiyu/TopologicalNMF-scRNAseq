@@ -12,25 +12,25 @@ pip install numpy scikit-learn wget scipy
 
 ## Running the Code
 * main_nmf_benchmark.py
-* * Computes the NMF, rNMF, GNMF and rGNMF for the given data.
+  * Computes the NMF, rNMF, GNMF and rGNMF for the given data.
   * python main_nmf_benchmark.py --data [DATA NAME]
   * The default is set to GSE75748time, but you can change it using the below example.
 ```
 python main_nmf_benchmark.py --data GSE75748time
 ```
 * main_tnmf.py
-* * Computes the topological nonnegative matrix factorization
+  * Computes the topological nonnegative matrix factorization
   * --data [DATA NAME]
   * --method [METHOD]
-  * * choose between krTNMF, rTNMF, kTNMF, TNMF. Refer to Table 1 of the paper for the abbreviation
+    * choose between krTNMF, rTNMF, kTNMF, TNMF. Refer to Table 1 of the paper for the abbreviation
   * --n_neighbors [N_NEIGBORS]
-  * * Number of neighbors to consider for the cutoff based filtration. Default is 8
+    * Number of neighbors to consider for the cutoff based filtration. Default is 8
   * --weights [WEIGHTS]
-  * * The weights associated to each filtration. Input a list, such as 1,0,1,0,1,0,1,0.
+    * The weights associated to each filtration. Input a list, such as 1,0,1,0,1,0,1,0.
     * The weights will be normalized to 1 in the code
   * --l [LAMBDA]
-  * * Hyperparameter for GNMF and rGNMF. lambda = 10^l. Default is 0
-* * For krTNMF
+    * Hyperparameter for GNMF and rGNMF. lambda = 10^l. Default is 0
+  * For krTNMF
 ```
 python main_tnmf.py --data GSE75748time --method krTNMF --weights 1,0,1,0,1,0,1,1 --l 0
 ```
@@ -51,12 +51,12 @@ python main_tnmf.py --data GSE75748time --method TNMF --weights 1,0,1,0,1,0,1,1 
 
 ## Content:
 * main_nmf_benchmark.py
-* * computes NMF, rNMF, GNMF and rGNMF
+  * computes NMF, rNMF, GNMF and rGNMF
 * main_tnmf.py
-* * Computes the krTNMF, rTNMF, kTNMF, TNMF
+  * Computes the krTNMF, rTNMF, kTNMF, TNMF
 * ./SingleCellDataProcess/
-* * Processed the scRNA-seq data
+  * Processed the scRNA-seq data
 * ./initilization/
-* * Contains the nndsvda initialization, which was modified from sklearn's nndsvda
+  * Contains the nndsvda initialization, which was modified from sklearn's nndsvda
 * ./algorithm/
-* * contains all the code
+  * contains all the code

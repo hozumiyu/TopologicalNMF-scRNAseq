@@ -30,7 +30,7 @@ python main_nmf_benchmark.py --data GSE75748time
     * The weights will be normalized to 1 in the code
   * --l [LAMBDA]
   * * Hyperparameter for GNMF and rGNMF. lambda = 10^l. Default is 0
-  * For krTNMF
+* * For krTNMF
 ```
 python main_tnmf.py --data GSE75748time --method krTNMF --weights 1,0,1,0,1,0,1,1 --l 0
 ```

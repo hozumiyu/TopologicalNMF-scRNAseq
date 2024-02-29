@@ -70,16 +70,13 @@ I will be moving to Georgia Institute of Technology starting next semster. Email
 
 ## Citation
 ```
-@article{HOZUMI2024115842,
-title = {Analyzing single cell RNA sequencing with topological nonnegative matrix factorization},
-journal = {Journal of Computational and Applied Mathematics},
-volume = {445},
-pages = {115842},
-year = {2024},
-issn = {0377-0427},
-doi = {https://doi.org/10.1016/j.cam.2024.115842},
-url = {https://www.sciencedirect.com/science/article/pii/S0377042724000918},
-author = {Yuta Hozumi and Guo-Wei Wei}}
+@article{hozumi2024analyzing,
+  title={Analyzing single cell RNA sequencing with topological nonnegative matrix factorization},
+  author={Hozumi, Yuta and Wei, Guo-Wei},
+  journal={Journal of Computational and Applied Mathematics},
+  pages={115842},
+  year={2024},
+  publisher={Elsevier}
 }
 ```
 ## Related paper

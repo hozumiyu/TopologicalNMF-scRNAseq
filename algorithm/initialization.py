@@ -1,8 +1,7 @@
 # -*- coding: utf-8 -*-
 """
-Created on Tue May 30 10:23:38 2023
-
-@author: Yuta
+Updated on 2/29/2024 
+@author: yutah
 """
 
 import numpy as np
@@ -11,7 +10,10 @@ from math import sqrt
 import os
 
 '''
+Construct the NNDSVDA initialization.
 This is nndsvd implementation taken from sklearn
+Difference: sklearn's implementation utilize randomized SVD. This utilizes the full SVD, and is more accurate
+I have provided the output for these in the repository under '/initialization/', so that you don't have to wait for SVD'
 '''
 
 def makeFolder(outpath):

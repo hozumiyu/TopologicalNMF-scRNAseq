@@ -1,6 +1,13 @@
+# -*- coding: utf-8 -*-
+"""
+Updated on 2/29/2024 
+@author: yutah
+"""
 import numpy as np
 
-
+'''
+Compute the graph Lapacian induced by the k-NN heat kernel
+'''
 
 def Euclidean_distance(x):
     """
@@ -23,12 +30,11 @@ def Euclidean_distance(x):
 
 
 def rbf(distance, scale):
-    return np.exp(- np.power(distance/scale, 2) )
+    return np.exp(- distance**2/scale**1.5) 
 
 def computeGraphLaplacian(X, n_neighbors):
     N = X.shape[0]
     distance = Euclidean_distance(X)
-    print(distance)
     scale = np.max(distance)
     
     heat_kernel = rbf(distance, scale)

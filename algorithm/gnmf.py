@@ -1,7 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Thu Jun 29 14:04:41 2023
-
+Updated on 2/29/2024 
 @author: yutah
 """
 
@@ -60,8 +59,8 @@ class GNMF():
     
     
     def updateH(self, W, H):
-        numerator = W.T @self.X + 2*self.l*H@self.A
-        denominator = W.T@W@ H + 2*self.l *H@self.D +  1e-9
+        numerator = W.T @self.X + self.l*H@self.A
+        denominator = W.T@W@ H + self.l *H@self.D +  1e-9
         H = H * numerator / denominator
         return H
     
@@ -83,10 +82,8 @@ class GNMF():
         #self.adjacency_diagonal()
         iteration = 1
         loss_prev = 1e9; curr_loss = self.compute_loss( W, H)
-        print(self.L)
         while iteration < self.max_iter and np.abs(loss_prev - curr_loss) / loss_prev > self.tol:
             loss_prev = curr_loss
-            H_prev = H.copy()
             W, H = self.multiplicative_update(W, H)
             curr_loss = self.compute_loss( W, H)
             print('Iteration:', iteration, 'Current loss:', curr_loss, np.abs(loss_prev - curr_loss) / loss_prev)

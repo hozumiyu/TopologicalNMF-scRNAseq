@@ -1,7 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Thu Dec 15 20:46:18 2022
-
+Updated on 2/29/2024 
 @author: yutah
 """
 
@@ -11,6 +10,10 @@ import csv
 import os
 from sklearn.cluster import KMeans
 
+'''
+This file is an auxilary file used for preprocessing of the data
+'''
+
 def makeFolder(outpath):
     try:
         os.makedirs(outpath)
@@ -19,6 +22,7 @@ def makeFolder(outpath):
     return
 
 def load_X(data, inpath, data_process_path):
+    #load the data. Also, download the data if it is not available
     if not os.path.exists(inpath + data + '/%s_data.csv'%(data)):
         os.system('python %s/main.py --data %s --process_directory %s --outpath %s'%(data_process_path, data, data_process_path, inpath) )
     inpath = inpath + data + '/'
@@ -30,6 +34,7 @@ def load_X(data, inpath, data_process_path):
 
 
 def load_y(data, inpath, data_process_path):
+    #load the labels. Also, download the data if it is not available
     if not os.path.exists(inpath + data + '/%s_labels.csv'%(data)):
         os.system('python %s/main.py --data %s --process_directory %s --outpath %s'%(data_process_path, data, data_process_path, inpath) )
     inpath = inpath + data + '/'
@@ -40,6 +45,7 @@ def load_y(data, inpath, data_process_path):
 
 
 def drop_sample(X, y):
+    # Removed samples of class whose class size is less than 15
     original = X.shape[1]
     labels = np.unique(y)
     good_index = []
@@ -56,22 +62,3 @@ def drop_sample(X, y):
     return X[:, good_index], y[good_index]
 
 
-def variance_cutoff(X, cutoff = 0.8):
-    X = np.log2(1+X)
-    index = np.arange(X.shape[0])
-    
-    variance = np.var(X, axis = 1)
-    v_idx = np.where(variance > 1e-6)[0]
-    new_index  = index[v_idx]
-    
-    variance = variance[new_index]
-    
-    M = variance.shape[0]
-    cut = M - int(np.ceil(M * cutoff))
-    print('Removing %d genes'%cut)
-    new_larget_variance_index = np.argsort(variance)   #order the nonzero variance from smallest to largest
-    print(variance[new_larget_variance_index])
-    new_index = new_index[new_larget_variance_index[cut:]]
-    new_index.sort()
-    
-    return X[new_index], new_index

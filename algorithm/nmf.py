@@ -1,10 +1,8 @@
 # -*- coding: utf-8 -*-
 """
-Created on Thu Jun 29 14:04:41 2023
-
+Updated on 2/29/2024 
 @author: yutah
 """
-
 import numpy as np
 
 

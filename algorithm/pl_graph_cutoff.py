@@ -1,6 +1,14 @@
+# -*- coding: utf-8 -*-
+"""
+Updated on 2/29/2024 
+@author: yutah
+"""
+
 import numpy as np
 
-
+'''
+Constructs the 0-persistent Laplacian indueced by a heat kernel-based filtration
+'''
 
 def Euclidean_distance(x):
     """
@@ -32,7 +40,7 @@ def heatKernel(distance, n_neighbors, scale):
     
     
 
-def computePersistentLaplacian(X, n_neighbors, weights):
+def computePersistentLaplacian_cutoff(X, n_neighbors, weights):
     N = X.shape[0]
     T = len(weights)
     weights = weights / np.sum(weights)
@@ -41,7 +49,6 @@ def computePersistentLaplacian(X, n_neighbors, weights):
     
     HEAT = heatKernel(distance, n_neighbors, scale)
     l_min = np.min(HEAT[HEAT > 0])
-    print(l_min)
     l_max = np.max(HEAT)
     d = l_max - l_min
     A = np.zeros([N, N])   #adjacency matrix

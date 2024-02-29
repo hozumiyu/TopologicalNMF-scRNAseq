@@ -1,6 +1,14 @@
+# -*- coding: utf-8 -*-
+"""
+Updated on 2/29/2024 
+@author: yutah
+"""
+
 import numpy as np
 
-
+'''
+Constructs the 0-persistent Laplacian indueced nearest neighbors
+'''
 
 def Euclidean_distance(x):
     """

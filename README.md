@@ -62,3 +62,33 @@ python main_nmf_benchmark.py --data GSE75748time
   * Contains the nndsvda initialization, which was modified from sklearn's nndsvda
 * ./algorithm/
   * contains all the code
+
+## Contact
+This repository is managed by Yuta Hozumi, hozumiyu@msu.edu
+
+I will be moving to Georgia Institute of Technology starting next semster. Email will be updated.
+
+## Citation
+@article{HOZUMI2024115842,
+title = {Analyzing single cell RNA sequencing with topological nonnegative matrix factorization},
+journal = {Journal of Computational and Applied Mathematics},
+volume = {445},
+pages = {115842},
+year = {2024},
+issn = {0377-0427},
+doi = {https://doi.org/10.1016/j.cam.2024.115842},
+url = {https://www.sciencedirect.com/science/article/pii/S0377042724000918},
+author = {Yuta Hozumi and Guo-Wei Wei},
+keywords = {Algebraic topology, Persistent Laplacian, ScRNA-seq, Dimensionality reduction, Machine learning},
+abstract = {Single-cell RNA sequencing (scRNA-seq) is a relatively new technology that has stimulated enormous interest in statistics, data science, and computational biology due to the high dimensionality, complexity, and large scale associated with scRNA-seq data. Nonnegative matrix factorization (NMF) offers a unique approach due to its meta-gene interpretation of resulting low-dimensional components. However, NMF approaches suffer from the lack of multiscale analysis. This work introduces two persistent Laplacian regularized NMF methods, namely, topological NMF (TNMF) and robust topological NMF (rTNMF). By employing a total of 12 datasets, we demonstrate that the proposed TNMF and rTNMF significantly outperform all other NMF-based methods. We have also utilized TNMF and rTNMF for the visualization of popular Uniform Manifold Approximation and Projection (UMAP) and t-distributed stochastic neighbor embedding (t-SNE).}
+}
+
+## Related paper
+We also have a PCA implementation of our persistent Laplacian
+@article{cottrell2023k,
+  title={K-Nearest-Neighbors Induced Topological PCA for Single Cell RNA-Sequence Data Analysis},
+  author={Cottrell, Sean and Hozumi, Yuta and Wei, Guo-Wei},
+  journal={ArXiv},
+  year={2023},
+  publisher={arXiv}
+}

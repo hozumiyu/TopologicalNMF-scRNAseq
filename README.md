@@ -69,7 +69,7 @@ For any question, please contact hozumiyu@msu.edu
 I will be moving to Georgia Institute of Technology starting next semster. Email will be updated.
 
 ## Citation
-'''
+```
 @article{HOZUMI2024115842,
 title = {Analyzing single cell RNA sequencing with topological nonnegative matrix factorization},
 journal = {Journal of Computational and Applied Mathematics},
@@ -81,10 +81,10 @@ doi = {https://doi.org/10.1016/j.cam.2024.115842},
 url = {https://www.sciencedirect.com/science/article/pii/S0377042724000918},
 author = {Yuta Hozumi and Guo-Wei Wei}}
 }
-'''
+```
 ## Related paper
 We also have a PCA implementation of our persistent Laplacian
-'''
+```
 @article{cottrell2023k,
   title={K-Nearest-Neighbors Induced Topological PCA for Single Cell RNA-Sequence Data Analysis},
   author={Cottrell, Sean and Hozumi, Yuta and Wei, Guo-Wei},
@@ -92,4 +92,4 @@ We also have a PCA implementation of our persistent Laplacian
   year={2023},
   publisher={arXiv}
 }
-'''
+```
